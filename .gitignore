@@ -1,0 +1,7 @@
+in/*.ipa
+out/
+work/
+.theos/
+*.o
+*.dylib
+!payload/*.dylib
